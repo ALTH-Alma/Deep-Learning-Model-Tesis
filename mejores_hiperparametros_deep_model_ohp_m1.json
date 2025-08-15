@@ -1,0 +1,19 @@
+{
+    "conv_filters": 96,
+    "dense1_units": 128,
+    "dense2_units": 192,
+    "activation_conv": "tanh",
+    "activation_dense1": "relu",
+    "activation_dense2": "relu",
+    "recurrent_activation": "hard_sigmoid",
+    "use_dropout1": false,
+    "use_dropout2": false,
+    "use_dropout3": false,
+    "dropout": 0.2,
+    "recurrent_dropout": 0.1,
+    "kernel_size": "5x5",
+    "optimizer": "rmsprop",
+    "learning_rate": 0.0007534045566818733,
+    "momentum": 0.7000000000000001,
+    "tiempo_minutos": 294.98
+}

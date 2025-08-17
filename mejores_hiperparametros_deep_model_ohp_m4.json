@@ -23,5 +23,6 @@
     "momentum": 0.5,
     "output_kernel_size": "3x3",
     "alpha_tsv": 0.2,
+    "padding_size": 1,
     "tiempo_minutos": 464.69
 }
